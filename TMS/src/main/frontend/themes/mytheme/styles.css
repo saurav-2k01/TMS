@@ -1,0 +1,5 @@
+vaadin-grid::part(header-cell) {
+    background-color: rgb(95, 115, 145);
+    color: white;
+}
+
